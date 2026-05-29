@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "beatflow",
+    "slug": "beatflow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "beatflow",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
